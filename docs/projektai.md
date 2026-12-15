@@ -40,7 +40,7 @@ pavadinimą. Juos pakeisti galima tik Render nustatymuose (naujas servisas arba 
 | 6 | Palydėk mane | `palydek-mane` (privati) | Veikia |
 | 7 | **Signa** (nauja) | `piktograma` | Demo |
 | 8 | **Rida** (nauja) | `ramuda` (privati) | Demo |
-| 9 | Visit Jonava | `scrimba-hometown-jonava` | Demo |
+| 9 | Jonavos gidas (buvo „Visit Jonava“, dabar <https://jonava.eu>) | `scrimba-hometown-jonava` | Veikia |
 | 10 | LAMP Login | `lamp-login-registration` | Demo |
 | 11 | RegiLogi | `php-register-login-lt` | Demo |
 | 12 | MOT Fashion Shop | `mot-fashion-shop` | Demo |
