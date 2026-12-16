@@ -1,5 +1,4 @@
 User-agent: *
 Allow: /
-Disallow: /cv/
 
-Sitemap: https://aldas-portfolio.site/sitemap.xml
+Sitemap: https://alditeq.lt/sitemap.xml

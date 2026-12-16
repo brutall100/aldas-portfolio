@@ -1,5 +1,5 @@
 # ════════════════════════════════════════════════════════════════
-#  aldas-portfolio.site — Apache / LiteSpeed configuration
+#  alditeq.lt — Apache / LiteSpeed configuration
 #
 #  NOT USED while the site is served from GitHub Pages: Pages is not
 #  Apache and ignores this file entirely. _config.yml does the same job
@@ -8,12 +8,6 @@
 # ════════════════════════════════════════════════════════════════
 
 # ── Keep build-only files off the live site ─────────────────────
-# cv/ holds the CV source, fonts and licenses. It is only needed on a
-# local machine when regenerating CV_Aldas.pdf, so nothing inside it
-# should be reachable from the web. 404 rather than 403, so the folder
-# does not even announce that it exists.
-RedirectMatch 404 ^/cv(/|$)
-
 # Hidden files and folders (.git, .gitignore, editor leftovers).
 # The well-known exception keeps future SSL and verification files working.
 RedirectMatch 404 /\.(?!well-known)

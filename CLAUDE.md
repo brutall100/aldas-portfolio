@@ -15,7 +15,7 @@ Notes for Claude when working on this repository.
   no dependencies.
 - Served by **GitHub Pages** from `main` at <https://alditeq.lt> (`CNAME`; it used to be
   aldas-portfolio.site). A merge to `main` goes live in 1–2 minutes.
-- `_config.yml` keeps build-only folders (`cv/`, `docs/`, READMEs) off the live site.
+- `_config.yml` keeps build-only files (`docs/`, READMEs, `CLAUDE.md`) off the live site.
   `.htaccess` does the same job for Apache hosting and is unused on Pages.
 - The contact form sends mail through **FormSubmit** (`formsubmit.co`), because Pages cannot
   send email. The form action uses FormSubmit's alias for the inbox instead of the address.
