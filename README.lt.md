@@ -23,7 +23,7 @@ Paprastas HTML, CSS ir JavaScript — be karkasų (frameworks) ir be „build“
 <img src="https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css&logoColor=white" alt="CSS">
 </p>
 
-[![Svetainė](https://img.shields.io/badge/Svetain%C4%97-aldas--portfolio.site-blue?style=for-the-badge)](https://aldas-portfolio.site)
+[![Svetainė](https://img.shields.io/badge/Svetain%C4%97-alditeq.lt-blue?style=for-the-badge)](https://alditeq.lt)
 
 ![Portfolio kompiuterio ekrane](docs/screenshot-desktop.png)
 
@@ -68,7 +68,7 @@ Paprastas HTML, CSS ir JavaScript — be karkasų (frameworks) ir be „build“
   </tr>
 </table>
 
-Daugiau projektų – [svetainėje](https://aldas-portfolio.site/#projects).
+Daugiau projektų – [svetainėje](https://alditeq.lt/#projects).
 
 ## Apie svetainę
 
@@ -98,7 +98,7 @@ docs/         README ekrano nuotraukos
 
 Svetainę rodo GitHub Pages iš `main` šakos, todėl `push` į `main` ir yra
 publikavimas. `CNAME` saugo domeno vardą, o `_config.yml` neleidžia publikuoti
-`cv/`, `docs/`, README failų ir `.htaccess`. `.htaccess` reikalingas tik Apache
+`docs/`, README failų ir `.htaccess`. `.htaccess` reikalingas tik Apache
 serveriui.
 
 ## Kontaktai

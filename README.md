@@ -23,7 +23,7 @@ Plain HTML, CSS and JavaScript — no frameworks and no build step.
 <img src="https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css&logoColor=white" alt="CSS">
 </p>
 
-[![Website](https://img.shields.io/badge/Website-aldas--portfolio.site-blue?style=for-the-badge)](https://aldas-portfolio.site)
+[![Website](https://img.shields.io/badge/Website-alditeq.lt-blue?style=for-the-badge)](https://alditeq.lt)
 
 ![Portfolio on a desktop screen](docs/screenshot-desktop.png)
 
@@ -68,7 +68,7 @@ Plain HTML, CSS and JavaScript — no frameworks and no build step.
   </tr>
 </table>
 
-More projects on the [website](https://aldas-portfolio.site/#projects).
+More projects on the [website](https://alditeq.lt/#projects).
 
 ## About this site
 
@@ -97,7 +97,7 @@ docs/         README screenshots
 ## Deploying
 
 GitHub Pages serves the site from `main`, so a push to `main` is the deploy.
-`CNAME` holds the custom domain and `_config.yml` keeps `cv/`, `docs/`, the
+`CNAME` holds the custom domain and `_config.yml` keeps `docs/`, the
 READMEs and `.htaccess` off the published site. `.htaccess` is only for
 Apache hosting.
 

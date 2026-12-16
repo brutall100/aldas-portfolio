@@ -6,7 +6,6 @@
 # Apache hosting. Jekyll already skips dotfiles, so .htaccess itself is never
 # served either.
 exclude:
-  - cv/          # CV source, fonts and licences — only needed locally
   - docs/        # README screenshots
   - README.md
   - README.lt.md
