@@ -10,6 +10,7 @@ exclude:
   - docs/        # README screenshots
   - README.md
   - README.lt.md
+  - CLAUDE.md    # notes for Claude, not part of the site
   - .htaccess    # Apache-only; inert on Pages, listed here to be explicit
 
 # Keep Jekyll from touching anything: no layouts, no Liquid rendering of the

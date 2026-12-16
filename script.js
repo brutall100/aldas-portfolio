@@ -519,4 +519,51 @@
       rotator.replaceChildren(word);
     }, 2600);
   }
+
+  /* ── Contact form ─────────────────────────────────────── */
+  var contactToggle = document.getElementById('contactToggle');
+  var contactForm = document.getElementById('contactForm');
+  if (contactToggle && contactForm) {
+    var formStatus = document.getElementById('formStatus');
+    var sendBtn = contactForm.querySelector('button[type="submit"]');
+
+    contactToggle.addEventListener('click', function () {
+      var open = contactForm.hidden;
+      contactForm.hidden = !open;
+      contactForm.classList.toggle('is-open', open);
+      contactToggle.setAttribute('aria-expanded', String(open));
+      if (open) contactForm.querySelector('input[name="name"]').focus();
+    });
+
+    function setStatus(text, kind) {
+      formStatus.textContent = text;
+      formStatus.className = 'form-status' + (kind ? ' is-' + kind : '');
+    }
+
+    contactForm.addEventListener('submit', function (e) {
+      e.preventDefault();
+      sendBtn.disabled = true;
+      setStatus('Sending…');
+
+      // FormSubmit's AJAX endpoint answers with JSON instead of redirecting.
+      fetch(contactForm.action.replace('formsubmit.co/', 'formsubmit.co/ajax/'), {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+        body: JSON.stringify(Object.fromEntries(new FormData(contactForm)))
+      })
+        .then(function (res) {
+          return res.json().then(function (data) {
+            if (!res.ok || String(data.success) !== 'true') throw new Error(data.message || 'Failed');
+          });
+        })
+        .then(function () {
+          contactForm.reset();
+          setStatus('Thank you! Your message is on its way. I will reply soon.', 'ok');
+        })
+        .catch(function () {
+          setStatus('Sorry, the message did not send. Please email me at aldas.kse@gmail.com.', 'error');
+        })
+        .then(function () { sendBtn.disabled = false; });
+    });
+  }
 })();
