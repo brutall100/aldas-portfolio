@@ -13,13 +13,14 @@ Notes for Claude when working on this repository.
 
 - Plain static site: `index.html`, `style.css`, `script.js`, `about-viz.js`. No build step,
   no dependencies.
-- Served by **GitHub Pages** from `main` at <https://aldas-portfolio.site> (`CNAME`).
-  A merge to `main` goes live in 1–2 minutes.
+- Served by **GitHub Pages** from `main` at <https://alditeq.lt> (`CNAME`; it used to be
+  aldas-portfolio.site). A merge to `main` goes live in 1–2 minutes.
 - `_config.yml` keeps build-only folders (`cv/`, `docs/`, READMEs) off the live site.
   `.htaccess` does the same job for Apache hosting and is unused on Pages.
 - The contact form sends mail through **FormSubmit** (`formsubmit.co`), because Pages cannot
-  send email. FormSubmit only delivers after the owner clicks the "Activate Form" link in
-  the first email it sends.
+  send email. The form action uses FormSubmit's alias for the inbox instead of the address.
+  FormSubmit activates **each site address separately**: the first message from a new domain
+  sends an "Activate Form" email that the owner must click. Its replies can take 40+ seconds.
 
 ## Things that must stay
 
