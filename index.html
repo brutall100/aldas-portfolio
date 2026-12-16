@@ -1283,16 +1283,57 @@
           <h2 class="section-title flash">Let's build something</h2>
           <p class="section-sub">
             Open to developer roles and freelance projects.
-            The fastest way to reach me is email.
+            Write me a message right here, or email me directly.
           </p>
 
-          <a href="mailto:aldas.kse@gmail.com" class="btn btn-primary btn-lg">
-            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
-              <path d="M3 7.5A1.5 1.5 0 0 1 4.5 6h15A1.5 1.5 0 0 1 21 7.5v9a1.5 1.5 0 0 1-1.5 1.5h-15A1.5 1.5 0 0 1 3 16.5Z" />
-              <path d="m3.5 8 8.5 5.5L20.5 8" />
-            </svg>
-            aldas.kse@gmail.com
-          </a>
+          <div class="contact-actions">
+            <button class="btn btn-primary btn-lg" id="contactToggle" type="button"
+              aria-expanded="false" aria-controls="contactForm">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M4 5h16v11H8l-4 4V5Z" />
+                <path d="M8 9.5h8M8 12.5h5" />
+              </svg>
+              Write me a message
+            </button>
+            <a href="mailto:aldas.kse@gmail.com" class="btn btn-ghost btn-lg">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M3 7.5A1.5 1.5 0 0 1 4.5 6h15A1.5 1.5 0 0 1 21 7.5v9a1.5 1.5 0 0 1-1.5 1.5h-15A1.5 1.5 0 0 1 3 16.5Z" />
+                <path d="m3.5 8 8.5 5.5L20.5 8" />
+              </svg>
+              aldas.kse@gmail.com
+            </a>
+          </div>
+
+          <!-- GitHub Pages cannot send mail, so FormSubmit forwards the message
+               to the inbox. Without JavaScript the form still posts normally. -->
+          <form class="contact-form" id="contactForm" hidden
+            action="https://formsubmit.co/aldas.kse@gmail.com" method="POST">
+            <input type="hidden" name="_subject" value="New message from aldas-portfolio.site">
+            <input type="hidden" name="_template" value="table">
+            <input type="text" name="_honey" class="contact-honey" tabindex="-1" autocomplete="off" aria-hidden="true">
+
+            <div class="field-row">
+              <label class="field">
+                <span>Name</span>
+                <input type="text" name="name" autocomplete="name" required maxlength="100">
+              </label>
+              <label class="field">
+                <span>Email</span>
+                <input type="email" name="email" autocomplete="email" required maxlength="200">
+              </label>
+            </div>
+            <label class="field">
+              <span>What can I help with?</span>
+              <textarea name="message" rows="5" required maxlength="5000"
+                placeholder="A website, an app, a job offer, or just a question…"></textarea>
+            </label>
+
+            <button class="btn btn-primary" type="submit">
+              Send message
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
+            </button>
+            <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+          </form>
 
           <ul class="social-list">
             <li>
