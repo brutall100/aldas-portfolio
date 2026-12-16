@@ -19,7 +19,7 @@ RedirectMatch 404 ^/cv(/|$)
 RedirectMatch 404 /\.(?!well-known)
 
 # Repo paperwork that is not part of the site.
-<FilesMatch "^(README\.md|package(-lock)?\.json)$">
+<FilesMatch "^(README(\.lt)?\.md|CLAUDE\.md|package(-lock)?\.json)$">
   <IfModule mod_authz_core.c>
     Require all denied
   </IfModule>
