@@ -17,10 +17,9 @@ Notes for Claude when working on this repository.
   aldas-portfolio.site). A merge to `main` goes live in 1–2 minutes.
 - `_config.yml` keeps build-only files (`docs/`, READMEs, `CLAUDE.md`) off the live site.
   `.htaccess` does the same job for Apache hosting and is unused on Pages.
-- The contact form sends mail through **FormSubmit** (`formsubmit.co`), because Pages cannot
-  send email. The form action uses FormSubmit's alias for the inbox instead of the address.
-  FormSubmit activates **each site address separately**: the first message from a new domain
-  sends an "Activate Form" email that the owner must click. Its replies can take 40+ seconds.
+- The contact form sends mail through **Web3Forms** (`api.web3forms.com`), because Pages cannot
+  send email. The access key in `index.html` is public by design; the owner's account is at
+  <https://app.web3forms.com>. It replaced FormSubmit, which took 40+ seconds to answer.
 
 ## Things that must stay
 

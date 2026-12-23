@@ -545,16 +545,14 @@
       sendBtn.disabled = true;
       setStatus('Sending…');
 
-      // FormSubmit can take most of a minute to answer, so say so instead of
-      // leaving "Sending…" on screen, and give up after two minutes.
+      // Say so when the reply is slow, and give up after 30 seconds.
       var slow = setTimeout(function () {
-        setStatus('Still sending… this can take up to a minute. Please keep this page open.');
+        setStatus('Still sending… please keep this page open.');
       }, 6000);
       var controller = 'AbortController' in window ? new AbortController() : null;
-      var limit = setTimeout(function () { if (controller) controller.abort(); }, 120000);
+      var limit = setTimeout(function () { if (controller) controller.abort(); }, 30000);
 
-      // FormSubmit's AJAX endpoint answers with JSON instead of redirecting.
-      fetch(contactForm.action.replace('formsubmit.co/', 'formsubmit.co/ajax/'), {
+      fetch(contactForm.action, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
         body: JSON.stringify(Object.fromEntries(new FormData(contactForm))),
@@ -562,19 +560,15 @@
       })
         .then(function (res) {
           return res.json().then(function (data) {
-            if (!res.ok || String(data.success) !== 'true') throw new Error(data.message || 'Failed');
+            if (!res.ok || !data.success) throw new Error(data.message || 'Failed');
           });
         })
         .then(function () {
           contactForm.reset();
           setStatus('Thank you! Your message is on its way. I will reply soon.', 'ok');
         })
-        .catch(function (err) {
-          // Each new site address has to be activated once from the inbox.
-          var inactive = /activat/i.test(err && err.message);
-          setStatus(inactive
-            ? 'The form is not switched on yet. Please email me at aldas.kse@gmail.com for now.'
-            : 'Sorry, the message did not send. Please email me at aldas.kse@gmail.com.', 'error');
+        .catch(function () {
+          setStatus('Sorry, the message did not send. Please email me at aldas.kse@gmail.com.', 'error');
         })
         .then(function () {
           clearTimeout(slow);
