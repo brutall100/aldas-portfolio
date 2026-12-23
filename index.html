@@ -1304,14 +1304,15 @@
             </a>
           </div>
 
-          <!-- GitHub Pages cannot send mail, so FormSubmit forwards the message
-               to the inbox. Without JavaScript the form still posts normally.
-               The random string is FormSubmit's alias for the inbox address. -->
+          <!-- GitHub Pages cannot send mail, so Web3Forms forwards the message
+               to the inbox. The access key is meant to be public: it can only
+               send to that inbox. -->
           <form class="contact-form" id="contactForm" hidden
-            action="https://formsubmit.co/e07695857fe7283742d68c77624c2ff2" method="POST">
-            <input type="hidden" name="_subject" value="New message from alditeq.lt">
-            <input type="hidden" name="_template" value="table">
-            <input type="text" name="_honey" class="contact-honey" tabindex="-1" autocomplete="off" aria-hidden="true">
+            action="https://api.web3forms.com/submit" method="POST">
+            <input type="hidden" name="access_key" value="10cf7ebe-dfa3-433d-83a4-ee43df508cbb">
+            <input type="hidden" name="subject" value="New message from alditeq.lt">
+            <input type="hidden" name="from_name" value="alditeq.lt">
+            <input type="checkbox" name="botcheck" class="contact-honey" tabindex="-1" autocomplete="off" aria-hidden="true">
 
             <div class="field-row">
               <label class="field">
